@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BC-AFK</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div id="container" class="hidden">
+
+
+    <div class="card">
+
+
+        <div class="logo">
+
+            BC
+
+        </div>
+
+
+
+        <h1 id="title">
+            BC-AFK
+        </h1>
+
+
+
+        <p id="message">
+
+            You are inactive.
+
+        </p>
+
+
+
+        <div class="circle">
+
+
+            <svg>
+
+                <circle
+                    class="background"
+                    cx="80"
+                    cy="80"
+                    r="70">
+                </circle>
+
+
+                <circle
+                    class="progress"
+                    cx="80"
+                    cy="80"
+                    r="70">
+                </circle>
+
+
+            </svg>
+
+
+
+            <div class="timer">
+
+                <span id="time">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    seconds
+
+                </small>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="footer">
+
+            Move your character to cancel AFK kick
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+<div id="notify" class="notify hidden">
+
+    <span id="notifyText"></span>
+
+</div>
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+
+</html>
